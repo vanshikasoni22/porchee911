@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
+@theme {
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+
+  --color-porsche-black: var(--porsche-black);
+  --color-deep-maroon: var(--deep-maroon);
+  --color-luxury-pink: var(--luxury-pink);
+  --color-soft-pink: var(--soft-pink);
+  --color-carbon-gray: var(--carbon-gray);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --porsche-black: #0f0f0f;
+  --deep-maroon: #4A0E1A;
+  --luxury-pink: #F8C8DC;
+  --soft-pink: #FFD6E8;
+  --carbon-gray: #1f1f1f;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-rajdhani), sans-serif;
+  background-color: var(--soft-pink);
+  color: var(--porsche-black);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-orbitron), sans-serif;
+}
+
+/* Custom Utilities if needed */
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@utility glass-dark {
+  background: rgba(15, 15, 15, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 214, 232, 0.1);
 }
